@@ -17,3 +17,10 @@
   3. Hæsta talan á upprunalega range
   4. Minnsta talan á nýja range
   5. Hæsta talan á nýja range
+
+## 5.3 Skrefamótor (stepper motors)
+**Hvernig er skrefamótor ólíkur hefðbundnum DC mótor?**
+
+**Í myndbandinu er talað um að skrefamótorar séu t.d. notaðir í 3d prentara, nefndu tvö önnur dæmi þar sem skrefamótorar nýtast betur en aðrar gerðir mótora.**
+- Fókus og stjórnun á myndavélum.
+- Prentara fyrir skýrar myndir.
