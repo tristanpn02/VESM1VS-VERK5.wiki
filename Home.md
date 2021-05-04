@@ -20,6 +20,8 @@
 
 ## 5.3 Skrefamótor (stepper motors)
 **Hvernig er skrefamótor ólíkur hefðbundnum DC mótor?**
+- Í skrefamótorar eru seglar inní skrefamótorinn sem að eru togaðir af koparspólur (vanalega) sem að geta verið stjórnaðir með microcontroller eða hringrás.
+- Skrefmótorar eru líka hægari og háværi en DC mótorar en eru mikið nákvæmari.
 
 **Í [myndbandinu](https://youtu.be/bkqoKWP4Oy4) er talað um að skrefamótorar séu t.d. notaðir í 3d prentara, nefndu tvö önnur dæmi þar sem skrefamótorar nýtast betur en aðrar gerðir mótora.**
 - Fókus og stjórnun á myndavélum.
