@@ -21,6 +21,6 @@
 ## 5.3 Skrefamótor (stepper motors)
 **Hvernig er skrefamótor ólíkur hefðbundnum DC mótor?**
 
-**Í myndbandinu er talað um að skrefamótorar séu t.d. notaðir í 3d prentara, nefndu tvö önnur dæmi þar sem skrefamótorar nýtast betur en aðrar gerðir mótora.**
+**Í [myndbandinu](https://youtu.be/bkqoKWP4Oy4) er talað um að skrefamótorar séu t.d. notaðir í 3d prentara, nefndu tvö önnur dæmi þar sem skrefamótorar nýtast betur en aðrar gerðir mótora.**
 - Fókus og stjórnun á myndavélum.
 - Prentara fyrir skýrar myndir.
