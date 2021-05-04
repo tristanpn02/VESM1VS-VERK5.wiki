@@ -13,7 +13,7 @@
 **Í [Controlling Servo with Potentiometer](https://lastminuteengineers.com/servo-motor-arduino-tutorial/#controlling-servo-with-a-potentiometer) er `map` fallið notað. Útskýrðu hvernig fallið virkar og vhað allar (5) inntaksbreyturnar þýða.**
 - `map` fallið er notað til þess að breyta tölu miðað við range milli talna (min/max) yfir í annað range, eins og t.d. fyrir gráður: `map(100, 0, 1023, 0, 180)`, þetta þýðir að við breytum `100` tölunni sem að er upprunalega í range á milli `0` til `1023` yfir í tölu skalað niður í range milli `0` til `180`.
 - 1. Talan sem að þú vilt breyta
-- 2. Minnsta talan á upprunalega range
-- 3. Hæsta talan á upprunalega range
-- 4. Minnsta talan á nýja range
-- 5. Hæsta talan á nýja range
+  2. Minnsta talan á upprunalega range
+  3. Hæsta talan á upprunalega range
+  4. Minnsta talan á nýja range
+  5. Hæsta talan á nýja range
